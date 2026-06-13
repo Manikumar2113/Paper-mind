@@ -1,0 +1,31 @@
+{
+  "name": "vectramind",
+  "version": "1.0.0",
+  "description": "Production-grade AI PDF chat application with RAG capabilities",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm install --prefix frontend",
+    "dev": "npm run dev:frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start:frontend": "npm start --prefix frontend",
+    "type-check": "npm run type-check --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "audit:fix": "npm audit fix --prefix frontend"
+  },
+  "keywords": [
+    "ai",
+    "rag",
+    "pdf",
+    "chat",
+    "fastapi",
+    "nextjs",
+    "typescript",
+    "python"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

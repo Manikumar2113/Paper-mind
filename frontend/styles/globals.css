@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Typography */
+  body {
+    @apply text-slate-900 dark:text-slate-50;
+  }
+
+  h1 {
+    @apply text-4xl font-bold tracking-tight;
+  }
+
+  h2 {
+    @apply text-3xl font-bold tracking-tight;
+  }
+
+  h3 {
+    @apply text-2xl font-bold tracking-tight;
+  }
+
+  h4 {
+    @apply text-xl font-bold;
+  }
+
+  h5 {
+    @apply text-lg font-bold;
+  }
+
+  h6 {
+    @apply text-base font-bold;
+  }
+
+  p {
+    @apply text-base text-slate-700 dark:text-slate-300;
+  }
+
+  /* Links */
+  a {
+    @apply text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 transition-colors;
+  }
+}
+
+@layer components {
+  /* Buttons */
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+
+  .btn-secondary {
+    @apply btn bg-slate-200 text-slate-900 hover:bg-slate-300 dark:bg-slate-700 dark:text-white dark:hover:bg-slate-600;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 shadow-sm;
+  }
+
+  .card-elevated {
+    @apply card shadow-md hover:shadow-lg transition-shadow;
+  }
+
+  /* Input Fields */
+  .input {
+    @apply px-3 py-2 bg-white dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all;
+  }
+
+  /* Loading */
+  .loading-spinner {
+    @apply animate-spin w-5 h-5 border-2 border-primary-300 border-t-primary-600;
+  }
+
+  /* Text utilities */
+  .text-muted {
+    @apply text-slate-600 dark:text-slate-400;
+  }
+
+  .text-subtle {
+    @apply text-slate-500 dark:text-slate-500;
+  }
+
+  /* Layout */
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+
+  .prose {
+    @apply text-base leading-relaxed text-slate-700 dark:text-slate-300;
+  }
+}
+
+@layer utilities {
+  /* Backdrop blur */
+  .backdrop-blur-sm {
+    backdrop-filter: blur(4px);
+  }
+
+  /* Gradients */
+  .gradient-primary {
+    @apply from-primary-400 to-primary-600;
+  }
+
+  /* Shadows */
+  .shadow-lg-dark {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100 dark:bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-600 rounded hover:bg-slate-400 dark:hover:bg-slate-500;
+}
+
+/* Selection */
+::selection {
+  @apply bg-primary-200 dark:bg-primary-700 text-slate-900 dark:text-white;
+}
+
+/* Markdown rendering */
+.markdown {
+  @apply space-y-4;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  @apply mt-6 mb-3 font-bold;
+}
+
+.markdown p {
+  @apply text-base leading-relaxed;
+}
+
+.markdown code {
+  @apply bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded text-sm font-mono;
+}
+
+.markdown pre {
+  @apply bg-slate-900 dark:bg-slate-950 text-slate-50 p-4 rounded-lg overflow-x-auto;
+}
+
+.markdown pre code {
+  @apply bg-transparent p-0;
+}
+
+.markdown blockquote {
+  @apply border-l-4 border-primary-500 pl-4 italic text-slate-600 dark:text-slate-400;
+}
+
+.markdown ul,
+.markdown ol {
+  @apply ml-4 space-y-2;
+}
+
+.markdown li {
+  @apply text-base text-slate-700 dark:text-slate-300;
+}
+
+.markdown a {
+  @apply text-primary-600 dark:text-primary-400 hover:underline;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
